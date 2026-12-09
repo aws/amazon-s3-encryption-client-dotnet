@@ -1,3 +1,10 @@
+## Release 2026-12-09
+
+### Amazon.Extensions.S3.Encryption (4.1.0)
+* Updated the AWS SDK for .NET dependencies to version 4.1
+* Removed the netcoreapp3.1 target framework
+* Added the net10.0 and net11.0 target frameworks
+
 ## Release 2026-07-01
 
 ### Amazon.Extensions.S3.Encryption (4.0.3)
