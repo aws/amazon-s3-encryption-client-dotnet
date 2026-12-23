@@ -26,7 +26,9 @@ namespace Amazon.Extensions.S3.Encryption.UnitTests
         public void DecryptWithoutEncryptionContext_SecurityProfileV2(SecurityProfile securityProfile)
         {
             var encryptionMaterialsV2 = new EncryptionMaterialsV2(KmsKeyId, Primitives.KmsType.KmsContext, new Dictionary<string, string>());
+#pragma warning disable 0618
             var amazonS3EncryptionClientV2 = new AmazonS3EncryptionClientV2(new AmazonS3CryptoConfigurationV2(securityProfile), encryptionMaterialsV2);
+#pragma warning restore 0618
             var mockSetupDecryptionHandlerV2 = new Mock<SetupDecryptionHandlerV2>(amazonS3EncryptionClientV2);
 
             mockSetupDecryptionHandlerV2.CallBase = true;
@@ -48,7 +50,9 @@ namespace Amazon.Extensions.S3.Encryption.UnitTests
         public void DecryptWithoutEncryptionContext_V2AndLegacy(SecurityProfile securityProfile)
         {
             var encryptionMaterialsV2 = new EncryptionMaterialsV2(KmsKeyId, Primitives.KmsType.KmsContext, new Dictionary<string, string>());
+#pragma warning disable 0618
             var amazonS3EncryptionClientV2 = new AmazonS3EncryptionClientV2(new AmazonS3CryptoConfigurationV2(securityProfile), encryptionMaterialsV2);
+#pragma warning restore 0618
             var mockSetupDecryptionHandlerV2 = new Mock<SetupDecryptionHandlerV2>(amazonS3EncryptionClientV2);
 
             mockSetupDecryptionHandlerV2.CallBase = true;

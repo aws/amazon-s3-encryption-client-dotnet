@@ -748,7 +748,7 @@ namespace Amazon.Extensions.S3.Encryption.IntegrationTests.Utilities
             {
                 var content = await reader.ReadToEndAsync();
                 var instructionData =
-                    Newtonsoft.Json.JsonConvert.DeserializeObject<Dictionary<string, string>>(content);
+                    System.Text.Json.JsonSerializer.Deserialize<Dictionary<string, string>>(content);
                 return instructionData;
             }
         }
