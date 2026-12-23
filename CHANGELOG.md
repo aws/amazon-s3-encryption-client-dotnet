@@ -1,3 +1,8 @@
+## Release 2026-12-23
+
+### Amazon.Extensions.S3.Encryption (4.1.1)
+* Update AWS SDK for .NET dependencies
+
 ## Release 2026-12-09
 
 ### Amazon.Extensions.S3.Encryption (4.1.0)
