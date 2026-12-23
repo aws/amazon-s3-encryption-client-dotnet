@@ -1,5 +1,6 @@
 <Project>
  <PropertyGroup>
+   <SuppressTfmSupportBuildWarnings>true</SuppressTfmSupportBuildWarnings>
    <BaseIntermediateOutputPath>$(MSBuildProjectDirectory)\obj\$(MSBuildProjectName)</BaseIntermediateOutputPath>
  </PropertyGroup>
 </Project>
